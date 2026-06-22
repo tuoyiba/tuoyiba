@@ -14,4 +14,4 @@
 #### 4、通过QQ、TG群反馈，我们将第一时间进行解决修复
 
 ## 小福利
-#### 推荐一款加速器，稳定极速，告别墙的困扰：https://prolandingpage.onelink.me/HVYA/fr5xi7x2
+#### 推荐一款加速器，稳定极速，告别墙的困扰：https://link.vtpro.xyz/register?share_id=c83f229f-4120-4283-85fb-0f0de57983c1&lang=zh
