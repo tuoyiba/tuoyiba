@@ -4,8 +4,8 @@
 #### 永久吃瓜地址：https://tuoyiba.com
 
 ## 商务合作 联系电报（Telegram）
-#### 官方TG群 https://t.me/tuoyiba
-#### 官方商务TG @tuoyiba
+#### 官方TG群 https://t.me/tuoyiav
+#### 官方商务TG @tuoyiav
 
 ## 分享有你
 #### 1、请把网址、QQ群、TG群分享给身边需要的小伙伴，您的分享转发是我们前进的动力！！！
